@@ -1,0 +1,431 @@
+      
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audira</title>
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <header class="w-full">
+      <nav>
+        <img src="./images/logo.png" alt="" class="logo">
+        <a href="#" class="btn radius">Buy Now</a>
+      </nav>
+    </header>
+
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
+        <div id="main" class="w-full">
+          <img src="./images/brown.png" alt="" id="headphone">
+
+          <!-- Section 1 -->
+          <div id="section1">
+            <h1 class="heading">Modern Harmony</h1>
+          </div>
+
+          <!-- Section 2 -->
+          <div id="section2">
+            <div class="content-wrapper">
+              <h2 class="heading">True Clarity</h2>
+              <p>
+                Engineered for clarity, comfort, and immersive sound — Audira
+                redefines your listening experience with style and performance
+                in perfect harmony.
+              </p>
+              <a href="" class="btn radius">Buy Now</a>
+            </div>
+            <div class="feature-wrapper">
+              <div class="feature-box radius">
+                <div class="feature-name">Crystal-Clear Audio</div>
+                <div class="feature-detail">
+                  Hear every detail with balanced bass and studio-quality mids
+                  and highs.
+                </div>
+              </div>
+              <div class="feature-box radius">
+                <div class="feature-name">All-Day Comfort</div>
+                <div class="feature-detail">
+                  Lightweight build with plush ear cushions and ergonomic fit.
+                </div>
+              </div>
+              <div class="feature-box radius">
+                <div class="feature-name">40+ Hour Battery Life</div>
+                <div class="feature-detail">
+                  Long-lasting performance, wherever you go.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 3 -->
+          <div id="section3">
+            <h2 class="heading">Masterbeat</h2>
+            <div class="content-wrapper">
+              <video width="500" height="auto" autoplay loop muted class="radius">
+                <source src="./images/video.mp4" type="video/mp4" />
+              </video>
+              <div class="content">
+                 <p>
+                  Crafted for the modern audiophile, Audira headphones deliver
+                  sound so rich, it pulses through your senses. From crisp highs
+                  to deep, rolling bass—you don’t just hear it, you feel it.
+                </p>
+                <p>
+                  Whether you're in focus mode or free flow, the precision-tuned
+                  audio adapts to your pace. With Masterbeat, music becomes your
+                  personal soundtrack—bold, immersive, unforgettable.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 4 -->
+          <div id="section4">
+            <img src="./images/img1.jpeg" alt="" class="img1 radius">
+            <img src="./images/img2.jpeg" alt="" class="img2 radius">
+            <img src="./images/img3.jpeg" alt="" class="img3 radius">
+          </div>
+
+          <!-- Section 5 -->
+          <div id="section5">
+            <h2 class="heading">Top Picks</h2>
+            <div class="product-section">
+              <div class="product">
+                <img src="./images/green.png" alt="Audira One" class="product-img">
+                <div class="name">Audira One</div>
+                <div class="price">₹4,499</div>
+              </div>
+              <div class="product">
+                <!-- <img src="" alt="Audira Plus" class="product-img"> -->
+                <div class="name" style="margin-top: 10px;">Audira Plus</div>
+                <div class="price" style="margin-top: 10px;">₹7,499</div>
+              </div>
+              <div class="product">
+                <img src="./images/black.png" alt="Audira Max Pro" class="product-img">
+                <div class="name">Audira Max Pro</div>
+                <div class="price">₹11,499</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Section 6 -->
+        <div id="section6" class="w-full">
+          <img src="./images/img4.jpg" class="radius" alt="">
+          <div class="content-wrapper">
+            <h2 class="heading">Pure Escape</h2>
+             <p>
+              Step into a world where every note feels alive. Audira
+              headphones are engineered to create a sound experience that
+              surrounds you—deep, rich, and breathtaking.
+            </p>
+            <p>
+              Whether you're working, relaxing, or moving, our design blends
+              comfort and clarity for every lifestyle. You don’t just listen — 
+              you feel the moment.
+            </p>
+          </div>
+        </div>
+
+
+        <!-- Customer Reviews Section -->
+  <section id="reviews" class="w-full reveal-section">
+          <h2 class="heading">What Our Customers Say</h2>
+          <div class="reviews-slider-container">
+            <button class="slider-btn" id="prevReview">&#8592;</button>
+            <div class="reviews-track" id="reviewsTrack">
+              <!-- Reviews will be injected here -->
+            </div>
+            <button class="slider-btn" id="nextReview">&#8594;</button>
+          </div>
+          <div class="slider-dots" id="sliderDots"></div>
+        </section>
+
+        <script>
+        // Multi-card slider for reviews
+        const reviews = [
+          {
+            text: '“The sound quality is next level. I can wear these all day without discomfort!”',
+            author: '- Priya S.',
+            icon: '🎧'
+          },
+          {
+            text: '“Battery life is insane and the design is super stylish. Highly recommended!”',
+            author: '- Rahul M.',
+            icon: '🔋'
+          },
+          {
+            text: '“Best headphones I’ve ever owned. The bass is deep and clear!”',
+            author: '- Ayesha K.',
+            icon: '🎵'
+          },
+          {
+            text: '“Noise cancellation is amazing. Perfect for travel and work!”',
+            author: '- Karan V.',
+            icon: '✈️'
+          },
+          {
+            text: '“Customer support was super helpful and quick!”',
+            author: '- Meera T.',
+            icon: '💬'
+          },
+          {
+            text: '“Looks premium and feels premium. Worth every rupee!”',
+            author: '- Aman S.',
+            icon: '⭐'
+          }
+        ];
+        const cardsToShow = 3;
+        let currentStart = 0;
+        const reviewsTrack = document.getElementById('reviewsTrack');
+        const sliderDots = document.getElementById('sliderDots');
+
+        function renderReviews() {
+          reviewsTrack.innerHTML = '';
+          for (let i = 0; i < cardsToShow; i++) {
+            const idx = (currentStart + i) % reviews.length;
+            const r = reviews[idx];
+            const card = document.createElement('div');
+            card.className = 'review-slide radius';
+            card.innerHTML = `<div class="review-icon">${r.icon}</div><p>${r.text}</p><span>${r.author}</span>`;
+            reviewsTrack.appendChild(card);
+          }
+          renderDots();
+        }
+
+        function renderDots() {
+          sliderDots.innerHTML = '';
+          for (let i = 0; i < reviews.length; i++) {
+            const dot = document.createElement('span');
+            dot.className = 'slider-dot' + (i === currentStart ? ' active' : '');
+            dot.onclick = () => { currentStart = i; renderReviews(); resetAutoSlide(); };
+            sliderDots.appendChild(dot);
+          }
+        }
+
+        document.getElementById('prevReview').onclick = function() {
+          currentStart = (currentStart - 1 + reviews.length) % reviews.length;
+          renderReviews();
+          resetAutoSlide();
+        };
+        document.getElementById('nextReview').onclick = function() {
+          currentStart = (currentStart + 1) % reviews.length;
+          renderReviews();
+          resetAutoSlide();
+        };
+
+        let autoSlideInterval = setInterval(() => {
+          currentStart = (currentStart + 1) % reviews.length;
+          renderReviews();
+        }, 3500);
+
+        function resetAutoSlide() {
+          clearInterval(autoSlideInterval);
+          autoSlideInterval = setInterval(() => {
+            currentStart = (currentStart + 1) % reviews.length;
+            renderReviews();
+          }, 3500);
+        }
+
+        renderReviews();
+        </script>
+
+  <!-- Featured In Section -->
+  <section id="featured" class="w-full reveal-section">
+          <h2 class="heading">Featured In</h2>
+          <div class="featured-logos modern">
+            <div class="featured-logo-card radius premium">
+              <img src="https://rolandcorp.com.au/blog/wp-content/uploads/2023/10/forbes-logo-transparent-free-png.webp" alt="Forbes" style="background:#fff; padding:8px; border-radius:8px; height:44px; width:44px; object-fit:contain;">
+              <span>Forbes</span>
+            </div>
+            <div class="featured-logo-card radius premium">
+              <img src="https://cdn0.iconfinder.com/data/icons/free-social-media-set/24/techcrunch-512.png" alt="TechCrunch" style="background:#fff; padding:8px; border-radius:8px; height:44px; width:44px; object-fit:contain;">
+              <span>TechCrunch</span>
+            </div>
+            <div class="featured-logo-card radius premium">
+              <img src="https://img.icons8.com/color/96/youtube-play.png" alt="YourStory" style="background:#fff; padding:8px; border-radius:8px; height:44px; width:44px;">
+              <span>YourStory</span>
+            </div>
+            <div class="featured-logo-card radius premium">
+              <img src="https://img.icons8.com/color/96/news.png" alt="NDTV" style="background:#fff; padding:8px; border-radius:8px; height:44px; width:44px;">
+              <span>NDTV</span>
+            </div>
+            <div class="featured-logo-card radius premium">
+              <img src="https://img.icons8.com/color/96/business.png" alt="Business Insider" style="background:#fff; padding:8px; border-radius:8px; height:44px; width:44px;">
+              <span>Business Insider</span>
+            </div>
+            <div class="featured-logo-card radius premium">
+              <img src="https://img.icons8.com/color/96/economic-improvement.png" alt="Economic Times" style="background:#fff; padding:8px; border-radius:8px; height:44px; width:44px;">
+              <span>Economic Times</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Meet the Team Section -->
+  <section id="team" class="w-full reveal-section">
+          <h2 class="heading">Meet the Team</h2>
+          <div class="team-wrapper modern">
+            <div class="team-card radius">
+              <div class="team-img-wrap">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Founder" class="team-img">
+              </div>
+              <h3>Arjun Mehta</h3>
+              <p>Founder & CEO</p>
+              <div class="team-socials">
+                <a href="#" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"></a>
+                <a href="#" title="Twitter"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+              </div>
+            </div>
+            <div class="team-card radius">
+              <div class="team-img-wrap">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Co-Founder" class="team-img">
+              </div>
+              <h3>Priya Sharma</h3>
+              <p>Co-Founder & CTO</p>
+              <div class="team-socials">
+                <a href="#" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"></a>
+                <a href="#" title="Twitter"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+              </div>
+            </div>
+            <div class="team-card radius">
+              <div class="team-img-wrap">
+                <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Design Lead" class="team-img">
+              </div>
+              <h3>Rohan Singh</h3>
+              <p>Design Lead</p>
+              <div class="team-socials">
+                <a href="#" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"></a>
+                <a href="#" title="Twitter"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Our Commitment Section -->
+  <section id="commitment" class="w-full reveal-section">
+          <h2 class="heading">Our Commitment</h2>
+          <div class="commitment-wrapper">
+            <div class="commitment-card radius">
+              <h3>Eco-Friendly Materials</h3>
+              <p>We use recycled plastics and sustainable packaging for a greener planet.</p>
+            </div>
+            <div class="commitment-card radius">
+              <h3>Community Support</h3>
+              <p>Audira donates a portion of profits to music education in underprivileged schools.</p>
+            </div>
+            <div class="commitment-card radius">
+              <h3>Quality Guarantee</h3>
+              <p>Every product is tested for durability and comes with a 1-year warranty.</p>
+            </div>
+          </div>
+        </section>
+        <!-- FAQ Section -->
+  <section id="faq" class="w-full reveal-section">
+          <h2 class="heading">Frequently Asked Questions</h2>
+          <div class="faq-wrapper">
+            <div class="faq-item radius">
+              <strong>Q: How long does the battery last?</strong>
+              <p>A: Up to 40 hours on a single charge.</p>
+            </div>
+            <div class="faq-item radius">
+              <strong>Q: Are Audira headphones wireless?</strong>
+              <p>A: Yes, all our models support Bluetooth connectivity.</p>
+            </div>
+            <div class="faq-item radius">
+              <strong>Q: Is there a warranty?</strong>
+              <p>A: Yes, every purchase comes with a 1-year warranty.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="w-full">
+            <img src="./images/logo.png" class="logo" alt="">
+            <div class="social">
+              <a href=""><img src="./images/fb.png" alt=""></a>
+              <a href=""><img src="./images/insta.png" alt=""></a>
+            </div>
+        </footer>
+
+      </div>
+    </div>
+
+    <!-- gsap -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script>
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('.reveal-section').forEach((section, i) => {
+      gsap.from(section, {
+        opacity: 0,
+        y: 120,
+        scale: 0.92,
+        duration: 1.2,
+        ease: 'expo.out',
+        stagger: 0.15,
+        scrollTrigger: {
+          trigger: section,
+          start: 'top 85%',
+          toggleActions: 'play reverse play reverse',
+        }
+      });
+    });
+
+    // Animate child cards inside each section for a cascade effect
+    gsap.utils.toArray('.reveal-section').forEach((section) => {
+      const cards = section.querySelectorAll('.radius, .review-slide, .faq-item, .team-card, .commitment-card, .featured-logo-card');
+      if(cards.length > 0) {
+        gsap.from(cards, {
+          opacity: 0,
+          y: 60,
+          scale: 0.96,
+          duration: 0.8,
+          ease: 'power2.out',
+          stagger: 0.13,
+          scrollTrigger: {
+            trigger: section,
+            start: 'top 90%',
+            toggleActions: 'play reverse play reverse',
+          }
+        });
+      }
+    });
+
+    // Hide headphone image when it scrolls past its section
+    ScrollTrigger.create({
+      trigger: '#section1',
+      start: 'bottom top+=60',
+      endTrigger: '#section2',
+      end: 'top top+=60',
+      onEnter: () => document.getElementById('headphone').classList.add('hide-headphone'),
+      onLeaveBack: () => document.getElementById('headphone').classList.remove('hide-headphone'),
+    });
+
+    // Enable smooth scrolling for the whole page
+    if(window.ScrollSmoother) {
+      ScrollSmoother.create({
+        wrapper: '#smooth-wrapper',
+        content: '#smooth-content',
+        smooth: 1.2,
+        effects: true
+      });
+    }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <!-- local js -->
+    <script src="main.js"></script>
+  </body>
+</html>
